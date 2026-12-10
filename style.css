@@ -286,4 +286,5 @@ form .primary { width: 100%; font-size: 1.05rem; padding: 0.95rem 1.3rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
   html { scroll-behavior: auto; }
+  .snowfall-canvas { display: none !important; }
 }
